@@ -1,7 +1,9 @@
 **💭 General Information**
 
 Email: jx2553@columbia.edu  
-Currently Working on: https://humor-week6-v3.vercel.app/
+Currently Working on: 
+https://funnystudy-weeks12-13.vercel.app 
+https://humor-week6-v3.vercel.app/
 
 🔗 www.linkedin.com/in/tinklyn-xiang | https://tinklynnnx.framer.ai | https://linktr.ee/tinklynnnx 
 
